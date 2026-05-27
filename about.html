@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя Сторінка</title>
+    <link rel="stylesheet" href="style (4).css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+        }
+
+        header, footer {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: lightgreen;
+            border-bottom: 2px solid green; 
+            min-height: 50px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden; 
+        }
+
+        nav li {
+            float: left;
+            width: 100px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 4em;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        nav li a:hover {
+            color: black;
+            background-color: white;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center; 
+            gap: 20px;                
+            padding: 40px 20px;
+            flex: 1;
+        }
+
+        .box {
+            border: solid grey;
+            flex: 1;                  
+            max-width: 450px; 
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1, h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Про нас</h1>
+        <p></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+    </nav>
+    <h2>Про наш проєкт: Подорожі, що надихають</h2>
+            
+            <h3>Чим займається наша компанія?</h3>
+            <p>Ми займаємося організацією та розробкою незабутніх екскурсійних та відпочинкових турів країнами Європи. Наша мета — відкрити для вас архітектурні пам'ятки, приховані природні локації, затишні європейські вулички та колоритні культурні традиції. Ми беремо на себе весь менеджмент подорожі: від детального планування маршруту до підбору найкращих гідів, щоб ви могли просто насолоджуватися моментом та відчувати яскраві емоції.</p>
+
+            <h3> Для кого створений цей сайт?</h3>
+            <p>Цей ресурс розроблений для туристів, мандрівників та всіх, хто мріє відкрити для себе дивовижні куточки Європи без зайвого клопоту. Він стане надійним помічником як для досвідчених шукачів пригод, так і для новачків, які лише планують свою першу незабутню подорож.</p>
+            
+
+            <h3>Чому користувачам варто довіряти саме нам?</h3>
+            <ul>
+                <li>Перевірені маршрути: Кожен готель, автобус чи екскурсія в наших турах ретельно відбираються та тестуються нашими експертами.</li>
+                <li>Турбота: Ми залишаємося на зв'язку з нашими туристами протягом усієї подорожі — від моменту виїзду до повернення додому.</li>
+                <li>Оптимальний баланс ціни та якості: Ми знаємо, як зробити європейську подорож насиченою, комфортною та водночас доступною для кожного.</li>
+            </ul>
+
+    <center><h2>Зворотний зв'язок</h2></center>
+        <form>
+            <label for="username">Ім'я:</label>
+            <input type="text" id="username">
+            
+            <label for="email">Електронна пошта:</label>
+            <input type="email" id="email">
+            
+            <label for="message">Повідомлення:</label>
+            <input type="textarea" id="message">
+            
+            <button type="submit">Відправити</button>
+        </form>
+
+    <footer>
+        <p>Створено учнем 10-Б класу (Косик Микола)</p>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>

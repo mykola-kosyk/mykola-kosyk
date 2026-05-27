@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя Сторінка</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+        }
+
+        header, footer {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: lightgreen;
+            border-bottom: 2px solid green; 
+            min-height: 50px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden; 
+        }
+
+        nav li {
+            float: left;
+            width: 100px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 4em;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        nav li a:hover {
+            color: black;
+            background-color: white;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center; 
+            gap: 20px;                
+            padding: 40px 20px;
+            flex: 1;
+        }
+
+        .box {
+            border: solid grey;
+            flex: 1;                  
+            max-width: 450px; 
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1, h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Тур по Європі</h1>
+        <p>Три грандіозні країни в одній подорожі: відчуйте колорит, історію та смак серця Європи!
+Оберіть той, який найкраще підходить до настрою вашої програми!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="box">
+            <h3>Франція</h3>
+            <p>Романтика, мистецтво та гастрономічний шик. Опис туру, що занурить мандрівників у витончену атмосферу французького шарму. На вас чекають легендарні музеї, вечірні прогулянки під вогнями Ейфелевої вежі, затишні кав'ярні з круасанами та знайомство з багатою історією, яка оживає на старовинних вуличках.</p>
+        </div>
+
+        <div class="box">
+            <h3>Італія</h3>
+            <p>Жива історія, сонце та незабутні смаки. Тур, створений для любителів яскравих емоцій та колориту. Маршрут проведе крізь величні античні руїни, шедеври епохи Відродження та мальовничі краєвиди. Це ідеальна нагода відчути філософію "dolce vita", насолоджуючись шедеврами архітектури, автентичною піцою та джелато.</p>
+        </div>
+
+        <div class="box">
+            <h3>Німеччина</h3>
+            <p>Сучасний драйв, величні замки та затишні традиції. Динамічна подорож, яка дивує контрастами. Від футуристичної архітектури мегаполісів та багатих музейних кварталів до казкових середньовічних палаців у Баварії. Тур пропонує ідеальний баланс між високим рівнем комфорту, німецьким затишком та багатою культурою.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Створено учнем 10-Б класу (Косик Микола)</p>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>

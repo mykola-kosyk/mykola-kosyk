@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <a href="gallery"></a>
+    <title>Моя Сторінка</title>
+    <style>
+
+        body {
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+        }
+
+        header, footer {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: lightgreen;
+            border-bottom: 2px solid green; 
+            min-height: 50px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden; 
+        }
+
+        nav li {
+            float: left;
+            width: 100px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 4em;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        nav li a:hover {
+            color: black;
+            background-color: white;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center; 
+            gap: 20px;                
+            padding: 40px 20px;
+            flex: 1;
+        }
+        .box {
+            border: 1px solid #ccc;
+            border-radius: 8px; /* Округлені куточки */
+            flex: 1;                  
+            max-width: 450px; 
+            min-width: 280px; /* Захист від занадто сильного стискання */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Легка тінь для об'єму */
+        box img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover; /* Щоб картинка не розтягувалася, а акуратно обрізалася */
+            border-radius: 6px;
+            margin-bottom: 15px;
+        .box {
+            border: solid grey;
+            flex: 1;                  
+            max-width: 450px; 
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1, h3 {
+            margin: 10px 0;
+        }
+        .tour-desc {
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.4;
+        }
+
+        /* Коротке речення про тур перед картками */
+        .tour-intro {
+            text-align: center;
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-top: 30px;
+            padding: 0 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Галерея</h1>
+        <p></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <div class="box">
+            <img src="https://picsum.photos/id/1067/500/350" alt="Франція">
+            <h3>Франція</h3>
+            <p class="tour-desc">Романтика, мистецтво та гастрономічний шик. Опис туру, що занурить мандрівників у витончену атмосферу французького шарму. На вас чекають легендарні музеї, вечірні прогулянки під вогнями Ейфелевої вежі та затишні кав'ярні.</p>
+        </div>
+
+        <div class="box">
+            <img src="https://picsum.photos/id/486/500/350" alt="Італія">
+            <h3>Італія</h3>
+            <p class="tour-desc">Жива історія, сонце та незабутні смаки. Тур, створений для любителів яскравих емоцій. Маршрут провек крізь величні античні руїни та мальовничі краєвиди. Це ідеальна нагода відчути філософію "dolce vita".</p>
+        </div>
+
+        <div class="box">
+            <img src="https://picsum.photos/id/1043/500/350" alt="Німеччина">
+            <h3>Німеччина</h3>
+            <p class="tour-desc">Сучасний драйв, величні замки та затишні традиції. Динамічна подорож, яка дивує контрастами: від футуристичної архітектури мегаполісів до казкових середньовічних палаців та затишних баварських містечок.</p>
+        </div>
+
+    </div>
+    <footer>
+        <p>Створено учнем 10-Б класу (Косик Микола)</p>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>
